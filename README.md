@@ -30,14 +30,3 @@ npm start
 ```bash
 npm run build
 ```
-
-## Публікація на GitHub та GitHub Pages
-```bash
-git init
-git add .
-git commit -m "Add FE labs 1-8 (Variant 1)"
-git branch -M main
-git remote add origin https://github.com/<username>/<repo-name>.git
-git push -u origin main
-```
-Далі у налаштуваннях репозиторію: **Settings → Pages → Branch: `main` / `(root)` → Save**.
