@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="keywords" content="JavaScript, події, регулярні вирази, валідація форми, таблиця 6x6, лабораторна робота 5, варіант 1">
+    <meta name="description" content="Лабораторна робота №5, Варіант 1: валідація форми за допомогою RegExp та інтерактивна таблиця 6x6.">
+    <title>Гнітій М. О., ІА-42, ЛР-5, Варіант 1</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>Лабораторна робота №5 — Варіант 1</h1>
+
+    <div class="main-grid">
+        <!-- Завдання 1: Форма для заповнення (Табл. 1, Вар. 1 -> рядки 1, 2, 3, 4, 5) -->
+        <section class="card">
+            <h2>Завдання 1. Форма для заповнення</h2>
+            <form id="validation-form" novalidate>
+                <div class="form-group">
+                    <label for="pib">ПІБ <span class="hint">(формат: ТТТТТТ Т.Т.)</span></label>
+                    <input type="text" id="pib" name="pib" placeholder="Гнітій М.О.">
+                    <small class="error-msg" id="err-pib"></small>
+                </div>
+
+                <div class="form-group">
+                    <label for="variant">Варіант <span class="hint">(формат: ЧЧ)</span></label>
+                    <input type="text" id="variant" name="variant" placeholder="01">
+                    <small class="error-msg" id="err-variant"></small>
+                </div>
+
+                <div class="form-group">
+                    <label for="group">Група <span class="hint">(формат: ТТ-ЧЧ)</span></label>
+                    <input type="text" id="group" name="group" placeholder="ІА-42">
+                    <small class="error-msg" id="err-group"></small>
+                </div>
+
+                <div class="form-group">
+                    <label for="phone">Телефон <span class="hint">(формат: (ЧЧЧ)-ЧЧЧ-ЧЧ-ЧЧ)</span></label>
+                    <input type="text" id="phone" name="phone" placeholder="(099)-123-45-67">
+                    <small class="error-msg" id="err-phone"></small>
+                </div>
+
+                <div class="form-group">
+                    <label for="idcard">ID-card <span class="hint">(формат: ТТ №ЧЧЧЧЧЧ)</span></label>
+                    <input type="text" id="idcard" name="idcard" placeholder="АВ №123456">
+                    <small class="error-msg" id="err-idcard"></small>
+                </div>
+
+                <button type="submit" class="btn-submit">Підтвердити</button>
+            </form>
+
+            <!-- Резервний блок виведення (також відкривається окреме вікно) -->
+            <div id="form-result" class="result-box hidden"></div>
+        </section>
+
+        <!-- Завдання 2: Таблиця 6x6 (Варіант 1: клітинка 1, dblClick — зміна кольору рядка) -->
+        <section class="card">
+            <h2>Завдання 2. Таблиця 6×6 (Варіант 1)</h2>
+            <p class="table-info">
+                Клітинка варіанта: <strong>№1</strong>. Наведення — випадковий колір;
+                Click — колір із палітри; Double Click — зміна кольору всього 1-го рядка.
+            </p>
+            <div class="palette-wrapper">
+                <label for="color-picker">Оберіть колір із палітри:</label>
+                <input type="color" id="color-picker" value="#ff3b30">
+            </div>
+            <table id="grid-table" class="grid-table"></table>
+        </section>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

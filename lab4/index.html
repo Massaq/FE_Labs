@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="keywords" content="HTML5, CSS3, JavaScript, DOM, getElementById, querySelector, лабораторна робота 4, варіант 1">
+    <meta name="description" content="Лабораторна робота №4, Варіант 1: доступ до DOM-елементів та керування зображенням за допомогою JavaScript.">
+    <title>Гнітій М. О., ІА-42, ЛР-4, Варіант 1</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Елемент 1 -->
+    <h2>Гнітій Максим Олександрович</h2>
+
+    <!-- Елемент 2: (n mod 10) + 1 = (1 mod 10) + 1 = 2 -> доступ через getElementById() -->
+    <p id="target-by-id" class="clickable">
+        Дата та місце народження: 8 квітня 2007 року, м. Охтирка.
+    </p>
+
+    <!-- Елемент 3: наступний елемент -> доступ через querySelector() -->
+    <p class="target-by-query clickable">
+        Освіта: загальноосвітня школа, м. Охтирка; НТУУ «КПІ ім. Ігоря Сікорського», ФІОТ, спеціальність 126 «Інформаційні системи та технології» (група ІА-42), м. Київ.
+    </p>
+
+    <p>Хобі:</p>
+    <ul>
+        <li>Програмування та веброзробка</li>
+        <li>Велоспорт</li>
+        <li>Фотографія</li>
+        <li>Настільні ігри</li>
+    </ul>
+
+    <p>Улюблені фільми:</p>
+    <ol>
+        <li>«Інтерстеллар» (Interstellar), 2014</li>
+        <li>«Початок» (Inception), 2010</li>
+        <li>«Матриця» (The Matrix), 1999</li>
+    </ol>
+
+    <p>
+        Львів — культурна столиця України, одне з наймальовничіших міст Європи з багатовіковою історією.
+        Історичний центр міста занесено до списку Світової спадщини ЮНЕСКО. Особливу атмосферу створюють
+        вузькі бруковані вулички, площа Ринок із міською Ратушею, затишні кав'ярні та унікальне поєднання
+        архітектурних стилів ренесансу, бароко й модерну.
+    </p>
+
+    <div id="image-container">
+        <a href="https://lviv.travel/" target="_blank" rel="noopener noreferrer" class="city-link">
+            <img src="img/lviv.svg" alt="Панорама Львова — Площа Ринок" class="city-image" width="550">
+        </a>
+    </div>
+
+    <div class="controls">
+        <button type="button" id="btn-add">Додати</button>
+        <button type="button" id="btn-zoom-in">Збільшити</button>
+        <button type="button" id="btn-zoom-out">Зменшити</button>
+        <button type="button" id="btn-remove">Видалити</button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

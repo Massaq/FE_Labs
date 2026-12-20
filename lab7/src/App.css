@@ -1,0 +1,108 @@
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 0;
+    padding: 24px 36px;
+    background-color: #f8f9fa;
+    color: #222222;
+}
+
+.app-container {
+    max-width: 1000px;
+    margin: 0 auto;
+    background-color: #ffffff;
+    padding: 28px 36px;
+    border-radius: 10px;
+    box-shadow: 0 4px 18px rgba(0, 0, 0, 0.06);
+}
+
+.clickable {
+    cursor: pointer;
+    padding: 6px 10px;
+    border-radius: 4px;
+    transition: background-color 0.25s ease, color 0.25s ease;
+    user-select: none;
+}
+
+.image-list {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin-top: 16px;
+}
+
+.city-image {
+    max-width: 100%;
+    height: auto;
+    border-radius: 6px;
+    display: block;
+}
+
+.controls {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 14px;
+}
+
+.controls button {
+    padding: 8px 18px;
+    font-size: 14px;
+    font-weight: 600;
+    border: 1px solid #018f8f;
+    background-color: #ffffff;
+    color: #018f8f;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.controls button:hover {
+    background-color: #018f8f;
+    color: #ffffff;
+}
+
+.divider {
+    margin: 36px 0;
+    border: none;
+    border-top: 2px solid #e5e7eb;
+}
+
+.goods-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+    gap: 24px;
+    margin-top: 20px;
+}
+
+.goods-card {
+    border: 1px solid #e5e7eb;
+    border-radius: 10px;
+    padding: 18px;
+    text-align: center;
+    background-color: #ffffff;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.goods-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+}
+
+.goods-image {
+    width: 140px;
+    height: 140px;
+    object-fit: contain;
+    margin-bottom: 12px;
+}
+
+.goods-name {
+    margin: 6px 0;
+    color: #1ca3ec;
+    font-size: 18px;
+}
+
+.goods-price {
+    margin: 0;
+    font-size: 15px;
+    font-weight: 600;
+    color: #333333;
+}

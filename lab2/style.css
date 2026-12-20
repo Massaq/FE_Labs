@@ -1,0 +1,92 @@
+/* Завдання 2: Створення зображення (Світлофор, Варіант 1) засобами CSS3 */
+
+.figures-wrapper {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 60px;
+    margin-top: 20px;
+}
+
+.figure-box {
+    text-align: center;
+}
+
+.figure-box h3 {
+    margin-bottom: 16px;
+    font-size: 16px;
+}
+
+/* ==================================================
+   Спосіб 1: За допомогою position (relative + absolute)
+   ================================================== */
+.traffic-light-pos {
+    position: relative;
+    width: 110px;
+    height: 256px;
+    margin: 0 auto;
+    background-color: #d8d8d8;
+    border: 2px solid #000000;
+    border-radius: 18px;
+    box-sizing: border-box;
+}
+
+.light-pos {
+    position: absolute;
+    left: 22px;
+    width: 62px;
+    height: 62px;
+    border: 2px solid #000000;
+    border-radius: 50%;
+    box-sizing: border-box;
+}
+
+.traffic-light-pos .light-red {
+    top: 18px;
+    background-color: #ff0000;
+}
+
+.traffic-light-pos .light-yellow {
+    top: 95px;
+    background-color: #ffff00;
+}
+
+.traffic-light-pos .light-green {
+    top: 172px;
+    background-color: #00b050;
+}
+
+/* ==================================================
+   Спосіб 2: За допомогою transform (translate)
+   ================================================== */
+.traffic-light-trans {
+    width: 110px;
+    height: 256px;
+    margin: 0 auto;
+    background-color: #d8d8d8;
+    border: 2px solid #000000;
+    border-radius: 18px;
+    box-sizing: border-box;
+}
+
+.light-trans {
+    width: 62px;
+    height: 62px;
+    border: 2px solid #000000;
+    border-radius: 50%;
+    box-sizing: border-box;
+}
+
+.traffic-light-trans .light-red {
+    background-color: #ff0000;
+    transform: translate(22px, 18px);
+}
+
+.traffic-light-trans .light-yellow {
+    background-color: #ffff00;
+    transform: translate(22px, 33px);
+}
+
+.traffic-light-trans .light-green {
+    background-color: #00b050;
+    transform: translate(22px, 48px);
+}

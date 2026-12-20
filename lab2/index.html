@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="keywords" content="HTML5, CSS3, таблиці, position, transform, лабораторна робота 2, варіант 1">
+    <meta name="description" content="Лабораторна робота №2, Варіант 1: таблиця HTML5 з об'єднанням комірок та створення зображення світлофора засобами CSS3.">
+    <title>Гнітій М. О., ІА-42, ЛР-2, Варіант 1</title>
+    <!-- Завдання 1: CSS-властивості для таблиці в цьому ж файлі -->
+    <style>
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            margin: 30px;
+            color: #222222;
+        }
+
+        h2 {
+            margin-top: 30px;
+            margin-bottom: 14px;
+        }
+
+        /* Таблиця за Варіантом 1 (nn = 01):
+           1-й рядок: #018f8f (контрастний текст: #f5f501)
+           2-й рядок: #f5f501 (контрастний текст: #018f8f)
+           При наведенні (:hover) кольори змінюються на протилежні. */
+        table.variant-table {
+            width: 720px;
+            max-width: 100%;
+            border-collapse: collapse;
+            table-layout: fixed;
+            text-align: center;
+            font-size: 16px;
+            font-weight: 600;
+        }
+
+        table.variant-table td {
+            border: 2px solid #222222;
+            height: 45px;
+            padding: 6px 10px;
+            transition: background-color 0.25s ease, color 0.25s ease;
+        }
+
+        .row-1 {
+            background-color: #018f8f;
+            color: #f5f501;
+        }
+
+        .row-1:hover {
+            background-color: #f5f501;
+            color: #018f8f;
+        }
+
+        .row-2 {
+            background-color: #f5f501;
+            color: #018f8f;
+        }
+
+        .row-2:hover {
+            background-color: #018f8f;
+            color: #f5f501;
+        }
+    </style>
+    <!-- Завдання 2: CSS-властивості для зображень в окремому файлі style.css -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h2>Завдання 1. Таблиця (Варіант 1)</h2>
+    <table class="variant-table">
+        <colgroup>
+            <col style="width: 25%;">
+            <col style="width: 25%;">
+            <col style="width: 25%;">
+            <col style="width: 12.5%;">
+            <col style="width: 12.5%;">
+        </colgroup>
+        <!-- 1-й рядок: ПІБ виконавця окремо в кожну комірку -->
+        <tr class="row-1">
+            <td colspan="2" rowspan="2">Гнітій</td>
+            <td>Максим</td>
+            <td rowspan="2">Олександрович</td>
+            <td rowspan="2"></td>
+        </tr>
+        <!-- 2-й рядок: група, номер лабораторної роботи, номер варіанту -->
+        <tr class="row-2">
+            <td>ІА-42, ЛР-2, Варіант 1</td>
+        </tr>
+        <!-- 3-й рядок (нижня симетрична частина структури Варіанта 1) -->
+        <tr>
+            <td></td>
+            <td rowspan="2"></td>
+            <td rowspan="2"></td>
+            <td colspan="2" rowspan="2"></td>
+        </tr>
+        <!-- 4-й рядок -->
+        <tr>
+            <td></td>
+        </tr>
+    </table>
+
+    <h2>Завдання 2. Зображення за Варіантом 1 (Світлофор)</h2>
+    <div class="figures-wrapper">
+        <div class="figure-box">
+            <h3>1. За допомогою position</h3>
+            <div class="traffic-light-pos">
+                <div class="light-pos light-red"></div>
+                <div class="light-pos light-yellow"></div>
+                <div class="light-pos light-green"></div>
+            </div>
+        </div>
+
+        <div class="figure-box">
+            <h3>2. За допомогою transform</h3>
+            <div class="traffic-light-trans">
+                <div class="light-trans light-red"></div>
+                <div class="light-trans light-yellow"></div>
+                <div class="light-trans light-green"></div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

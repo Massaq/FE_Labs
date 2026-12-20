@@ -1,0 +1,161 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f4f6f8;
+    color: #222222;
+    margin: 0;
+    padding: 24px;
+}
+
+h1 {
+    text-align: center;
+    margin-bottom: 28px;
+}
+
+.main-grid {
+    max-width: 1100px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(360px, 1fr));
+    gap: 28px;
+    align-items: start;
+}
+
+.card {
+    background-color: #ffffff;
+    border-radius: 10px;
+    padding: 24px;
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.07);
+}
+
+.card h2 {
+    margin-top: 0;
+    margin-bottom: 18px;
+    font-size: 20px;
+}
+
+.form-group {
+    margin-bottom: 14px;
+}
+
+.form-group label {
+    display: block;
+    font-weight: 600;
+    margin-bottom: 5px;
+    font-size: 14px;
+}
+
+.hint {
+    font-weight: 400;
+    color: #666666;
+    font-size: 12px;
+}
+
+.form-group input {
+    width: 100%;
+    padding: 10px 12px;
+    font-size: 15px;
+    border: 2px solid #d0d7de;
+    border-radius: 6px;
+    outline: none;
+    transition: border-color 0.2s ease, background-color 0.2s ease;
+}
+
+.form-group input:focus {
+    border-color: #018f8f;
+}
+
+.form-group input.invalid {
+    border-color: #e53935;
+    background-color: #fff5f5;
+}
+
+.form-group input.valid {
+    border-color: #2e7d32;
+    background-color: #f4fbf5;
+}
+
+.error-msg {
+    display: block;
+    color: #e53935;
+    font-size: 12px;
+    min-height: 16px;
+    margin-top: 3px;
+}
+
+.btn-submit {
+    width: 100%;
+    padding: 12px;
+    background-color: #018f8f;
+    color: #ffffff;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    margin-top: 6px;
+}
+
+.btn-submit:hover {
+    background-color: #016f6f;
+}
+
+.result-box {
+    margin-top: 18px;
+    padding: 14px;
+    border-radius: 6px;
+    background-color: #eef8f8;
+    border-left: 4px solid #018f8f;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+.result-box.hidden {
+    display: none;
+}
+
+/* Завдання 2: Таблиця 6x6 */
+.table-info {
+    font-size: 14px;
+    color: #444444;
+    margin-bottom: 14px;
+    line-height: 1.45;
+}
+
+.palette-wrapper {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 16px;
+}
+
+#color-picker {
+    width: 140px;
+    height: 36px;
+    border: 1px solid #cccccc;
+    border-radius: 4px;
+    cursor: pointer;
+    padding: 2px;
+}
+
+.grid-table {
+    width: 100%;
+    max-width: 390px;
+    border-collapse: collapse;
+    margin: 0 auto;
+    user-select: none;
+}
+
+.grid-table td {
+    border: 2px solid #333333;
+    width: 60px;
+    height: 55px;
+    text-align: center;
+    font-size: 18px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: background-color 0.2s ease, color 0.2s ease;
+}

@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#3a7bd5"/>
+      <stop offset="60%" stop-color="#7fb3d5"/>
+      <stop offset="100%" stop-color="#f9d29d"/>
+    </linearGradient>
+    <linearGradient id="sun" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#fff3b0"/>
+      <stop offset="100%" stop-color="#ff9f43"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="450" fill="url(#sky)"/>
+  <circle cx="650" cy="110" r="45" fill="url(#sun)" opacity="0.9"/>
+  <!-- Clouds -->
+  <g fill="#ffffff" opacity="0.75">
+    <ellipse cx="160" cy="85" rx="55" ry="20"/>
+    <ellipse cx="200" cy="75" rx="40" ry="18"/>
+    <ellipse cx="470" cy="70" rx="60" ry="18"/>
+    <ellipse cx="515" cy="65" rx="35" ry="15"/>
+  </g>
+  <!-- Distant hills (High Castle) -->
+  <path d="M0 330 Q180 230 380 310 T800 290 L800 450 L0 450 Z" fill="#4e6e58"/>
+  <path d="M0 360 Q250 280 500 340 T800 330 L800 450 L0 450 Z" fill="#3a5a40"/>
+  <!-- Lviv historic buildings & City Hall tower -->
+  <!-- Left buildings -->
+  <rect x="40" y="250" width="90" height="150" fill="#d9a066"/>
+  <polygon points="35,250 85,210 135,250" fill="#8b3a2b"/>
+  <rect x="135" y="270" width="80" height="130" fill="#e6be8a"/>
+  <polygon points="130,270 175,235 220,270" fill="#9c4221"/>
+  <!-- Cathedral dome -->
+  <rect x="225" y="255" width="95" height="145" fill="#e8d5b7"/>
+  <path d="M240 255 Q272 195 305 255 Z" fill="#3d7a6e"/>
+  <rect x="268" y="185" width="8" height="25" fill="#2b5950"/>
+  <!-- Town Hall (Ratusha) -->
+  <rect x="340" y="240" width="120" height="160" fill="#d8c3a5"/>
+  <rect x="372" y="120" width="56" height="125" fill="#e0cdb2"/>
+  <rect x="366" y="112" width="68" height="12" fill="#8e7f6b"/>
+  <circle cx="400" cy="155" r="14" fill="#ffffff" stroke="#333" stroke-width="2.5"/>
+  <line x1="400" y1="155" x2="400" y2="146" stroke="#333" stroke-width="2"/>
+  <line x1="400" y1="155" x2="408" y2="155" stroke="#333" stroke-width="2"/>
+  <polygon points="382,112 400,78 418,112" fill="#3d7a6e"/>
+  <!-- Right buildings -->
+  <rect x="470" y="265" width="90" height="135" fill="#c98a63"/>
+  <polygon points="465,265 515,225 565,265" fill="#7c2f23"/>
+  <rect x="570" y="245" width="100" height="155" fill="#dfbe9f"/>
+  <path d="M585 245 Q620 200 655 245 Z" fill="#46827a"/>
+  <rect x="680" y="275" width="85" height="125" fill="#d29a6c"/>
+  <polygon points="675,275 722,240 770,275" fill="#8b3a2b"/>
+  <!-- Windows -->
+  <g fill="#4a3c31" opacity="0.75">
+    <rect x="58" y="275" width="14" height="24" rx="2"/><rect x="96" y="275" width="14" height="24" rx="2"/>
+    <rect x="58" y="315" width="14" height="24" rx="2"/><rect x="96" y="315" width="14" height="24" rx="2"/>
+    <rect x="155" y="290" width="14" height="22" rx="2"/><rect x="185" y="290" width="14" height="22" rx="2"/>
+    <rect x="355" y="265" width="16" height="26" rx="2"/><rect x="392" y="265" width="16" height="26" rx="2"/><rect x="429" y="265" width="16" height="26" rx="2"/>
+    <rect x="355" y="310" width="16" height="26" rx="2"/><rect x="392" y="310" width="16" height="26" rx="2"/><rect x="429" y="310" width="16" height="26" rx="2"/>
+    <rect x="490" y="285" width="14" height="24" rx="2"/><rect x="526" y="285" width="14" height="24" rx="2"/>
+    <rect x="590" y="275" width="16" height="26" rx="2"/><rect x="634" y="275" width="16" height="26" rx="2"/>
+  </g>
+  <!-- Cobblestone square foreground -->
+  <rect x="0" y="395" width="800" height="55" fill="#6d6875"/>
+  <text x="400" y="430" text-anchor="middle" font-family="Georgia, serif" font-size="22" fill="#f8edeb" letter-spacing="2">ЛЬВІВ — ПЛОЩА РИНОК</text>
+</svg>
